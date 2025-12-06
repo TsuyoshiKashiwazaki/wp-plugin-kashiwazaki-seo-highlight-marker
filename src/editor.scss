@@ -1,0 +1,118 @@
+/**
+ * Editor-only styles for Kashiwazaki SEO Highlight Marker.
+ *
+ * @package Kashiwazaki_SEO_Highlight_Marker
+ */
+
+// Toolbar button.
+.kashiwazaki-highlight-marker-button {
+	&.is-pressed {
+		background-color: #1e1e1e;
+		color: #fff;
+	}
+}
+
+// Dropdown popover.
+.kashiwazaki-highlight-marker-popover {
+	.components-popover__content {
+		padding: 0;
+	}
+}
+
+// Color picker container.
+.kashiwazaki-highlight-marker-color-picker {
+	width: 240px;
+	padding: 12px;
+
+	&__header {
+		margin-bottom: 12px;
+		padding-bottom: 8px;
+		border-bottom: 1px solid #e0e0e0;
+	}
+
+	&__title {
+		font-size: 13px;
+		font-weight: 600;
+		color: #1e1e1e;
+	}
+
+	&__colors {
+		display: flex;
+		flex-direction: column;
+		gap: 4px;
+	}
+
+	&__color-button {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		width: 100%;
+		padding: 8px 10px;
+		border: 1px solid transparent;
+		border-radius: 4px;
+		background: transparent;
+		cursor: pointer;
+		transition: background-color 0.15s ease, border-color 0.15s ease;
+
+		&:hover:not(:disabled) {
+			background-color: #f0f0f0;
+		}
+
+		&:disabled {
+			opacity: 0.5;
+			cursor: not-allowed;
+		}
+
+		&.is-active {
+			background-color: #e7f5ff;
+			border-color: #007cba;
+		}
+	}
+
+	&__color-swatch {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 28px;
+		height: 28px;
+		border: 1px solid rgba(0, 0, 0, 0.1);
+		border-radius: 4px;
+		flex-shrink: 0;
+	}
+
+	&__sample-text {
+		font-size: 16px;
+		font-weight: 700;
+		color: #1e1e1e;
+		line-height: 1;
+	}
+
+	&__color-name {
+		font-size: 13px;
+		color: #1e1e1e;
+	}
+
+	&__actions {
+		margin-top: 12px;
+		padding-top: 12px;
+		border-top: 1px solid #e0e0e0;
+	}
+
+	&__remove-button {
+		width: 100%;
+		justify-content: center;
+	}
+
+	&__notice {
+		margin-top: 12px;
+		padding: 8px;
+		background-color: #f0f0f0;
+		border-radius: 4px;
+		text-align: center;
+
+		span {
+			font-size: 12px;
+			color: #757575;
+		}
+	}
+}

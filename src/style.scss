@@ -1,0 +1,43 @@
+/**
+ * Frontend styles for Kashiwazaki SEO Highlight Marker.
+ *
+ * These styles are applied both in the editor and on the frontend.
+ *
+ * @package Kashiwazaki_SEO_Highlight_Marker
+ */
+
+// Base marker style - applies to all markers.
+mark[class*="kashiwazaki-marker-"] {
+	padding: 0;
+	border-radius: 0;
+}
+
+// Yellow marker.
+mark.kashiwazaki-marker-yellow {
+	background: linear-gradient(transparent 50%, rgba(255, 235, 59, 0.5) 50%);
+}
+
+// Pink marker.
+mark.kashiwazaki-marker-pink {
+	background: linear-gradient(transparent 50%, rgba(244, 143, 177, 0.5) 50%);
+}
+
+// Green marker.
+mark.kashiwazaki-marker-green {
+	background: linear-gradient(transparent 50%, rgba(129, 199, 132, 0.5) 50%);
+}
+
+// Blue marker.
+mark.kashiwazaki-marker-blue {
+	background: linear-gradient(transparent 50%, rgba(100, 181, 246, 0.5) 50%);
+}
+
+// Orange marker.
+mark.kashiwazaki-marker-orange {
+	background: linear-gradient(transparent 50%, rgba(255, 183, 77, 0.5) 50%);
+}
+
+// Purple marker.
+mark.kashiwazaki-marker-purple {
+	background: linear-gradient(transparent 50%, rgba(186, 104, 200, 0.5) 50%);
+}

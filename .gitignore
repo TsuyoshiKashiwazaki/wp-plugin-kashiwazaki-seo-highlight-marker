@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+package.json
+package-lock.json
+
+# Build artifacts (optional - uncomment if you want to track build files)
+# build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Package lock (optional)
+# package-lock.json
