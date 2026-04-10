@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>トラブルシューティング - Kashiwazaki SEO Highlight Marker マニュアル</title>
+<link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+
+<button class="hamburger-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+
+<nav class="sidebar">
+<div class="sidebar-header"><h2 style="color:#fff;">Highlight Marker</h2><span class="version">v1.0.0</span><img src="images/main-visual.png" alt="" style="width:100%;border-radius:4px;margin-top:8px;"></div>
+<ul><li><a href="index.html">概要</a></li><li><a href="setup.html">インストール</a></li><li><a href="usage.html">使い方</a></li><li><a href="troubleshooting.html">トラブルシューティング</a></li></ul>
+</nav>
+
+<main class="content">
+
+<h1>トラブルシューティング</h1>
+
+<p class="lead">Kashiwazaki SEO Highlight Marker で問題が発生した場合の対処法をまとめています。本プラグインは非常にシンプルな構造のため、問題の多くは環境に起因します。</p>
+
+<h2>マーカーボタンが表示されない</h2>
+
+<h3>ブロックエディタが有効か確認する</h3>
+
+<p>本プラグインはブロックエディタ（Gutenberg）専用です。クラシックエディタプラグインを使用している場合、マーカーボタンは表示されません。</p>
+
+<div class="step">
+<span class="step-number">1</span>
+<div class="step-body">
+<p><strong>プラグイン</strong> 一覧で「Classic Editor」が有効になっていないか確認します。</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">2</span>
+<div class="step-body">
+<p>Classic Editor が有効な場合は無効化するか、設定でブロックエディタをデフォルトに変更してください。</p>
+</div>
+</div>
+
+<h3>プラグインが有効化されているか確認する</h3>
+
+<div class="step">
+<span class="step-number">1</span>
+<div class="step-body">
+<p>WordPress管理画面の <strong>プラグイン</strong> 一覧を開きます。</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">2</span>
+<div class="step-body">
+<p>「Kashiwazaki SEO Highlight Marker」が <strong>有効</strong> と表示されていることを確認します。「無効化」リンクが表示されていれば有効化済みです。</p>
+</div>
+</div>
+
+<h3>JavaScriptエラーを確認する</h3>
+
+<p>他のプラグインやテーマとのJavaScript競合が原因でボタンが表示されない場合があります。</p>
+
+<div class="step">
+<span class="step-number">1</span>
+<div class="step-body">
+<p>ブラウザの開発者ツール（F12キー）を開き、<strong>Console</strong> タブを確認します。</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">2</span>
+<div class="step-body">
+<p>赤色のエラーメッセージが表示されている場合、他のプラグインやテーマが原因の可能性があります。</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">3</span>
+<div class="step-body">
+<p>他のプラグインを一時的にすべて無効化し、デフォルトテーマ（Twenty Twenty-Fourなど）に切り替えて問題が解消するか確認してください。</p>
+</div>
+</div>
+
+<div class="callout callout-tip">
+<p class="callout-title">プラグイン競合の切り分け方</p>
+<p>すべてのプラグインを無効化した状態でマーカーボタンが表示される場合、1つずつプラグインを有効化していくことで競合するプラグインを特定できます。</p>
+</div>
+
+<h2>フロントエンドでマーカーが表示されない</h2>
+
+<h3>キャッシュをクリアする</h3>
+
+<p>キャッシュプラグインやCDNのキャッシュが原因で、最新のCSSが読み込まれていない可能性があります。</p>
+
+<div class="step">
+<span class="step-number">1</span>
+<div class="step-body">
+<p>使用中のキャッシュプラグイン（WP Super Cache、W3 Total Cache、LiteSpeed Cacheなど）のキャッシュをクリアします。</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">2</span>
+<div class="step-body">
+<p>CDN（Cloudflareなど）を使用している場合は、CDNのキャッシュもパージしてください。</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">3</span>
+<div class="step-body">
+<p>ブラウザのキャッシュもクリアし、ページを再読み込みします（Ctrl + Shift + R）。</p>
+</div>
+</div>
+
+<h3>CSSの読み込みを確認する</h3>
+
+<div class="step">
+<span class="step-number">1</span>
+<div class="step-body">
+<p>フロントエンドのページソース（Ctrl + U）を表示します。</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">2</span>
+<div class="step-body">
+<p>プラグインのCSS（<code>highlight-marker</code> を含むstylesheetリンク）が <code>&lt;head&gt;</code> 内に存在するか確認します。</p>
+</div>
+</div>
+
+<div class="callout callout-note">
+<p class="callout-title">CSSの最適化プラグインに注意</p>
+<p>CSS結合・最小化プラグイン（Autoptimize等）がマーカーのCSSを除外している場合があります。該当プラグインの設定を確認してください。</p>
+</div>
+
+<h2>テーマとの表示競合</h2>
+
+<p>一部のテーマでは、独自のスタイルがマーカーのCSSを上書きしてしまう場合があります。</p>
+
+<div class="step">
+<span class="step-number">1</span>
+<div class="step-body">
+<p>ブラウザの開発者ツール（F12キー）を開き、ハイライトされたテキストを右クリックして <strong>検証</strong>（Inspect）を選択します。</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">2</span>
+<div class="step-body">
+<p><strong>Styles</strong> パネルで、マーカーのCSSプロパティに取り消し線が引かれていないか確認します。取り消し線がある場合、テーマのCSSが優先されています。</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">3</span>
+<div class="step-body">
+<p>テーマのカスタムCSS（外観 &gt; カスタマイズ &gt; 追加CSS）で、マーカーのスタイルの詳細度を上げることで対応できる場合があります。</p>
+</div>
+</div>
+
+<h2>WordPressバージョンの互換性</h2>
+
+<table class="widefat">
+<thead>
+<tr><th style="width:35%;">状況</th><th>対処法</th></tr>
+</thead>
+<tbody>
+<tr><td>WordPress 6.0未満</td><td>WordPress 6.0以上にアップデートしてください。本プラグインはブロックエディタAPIのうちWP 6.0以降で安定したものを使用しています</td></tr>
+<tr><td>PHP 7.4未満</td><td>PHP 7.4以上にアップデートしてください。サーバーのPHPバージョンはホスティング管理画面から確認・変更できます</td></tr>
+<tr><td>マルチサイト環境</td><td>ネットワーク全体で有効化するか、個別サイトで有効化するかを選択できます。動作はどちらでも同じです</td></tr>
+</tbody>
+</table>
+
+<h2>アンインストール</h2>
+
+<p>本プラグインはデータベースに一切データを保存しないため、アンインストールは非常にクリーンです。</p>
+
+<div class="step">
+<span class="step-number">1</span>
+<div class="step-body">
+<p>WordPress管理画面の <strong>プラグイン</strong> 一覧から「Kashiwazaki SEO Highlight Marker」を <strong>無効化</strong> します。</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">2</span>
+<div class="step-body">
+<p><strong>削除</strong> をクリックしてプラグインファイルを削除します。</p>
+</div>
+</div>
+
+<div class="callout callout-note">
+<p class="callout-title">削除後のコンテンツについて</p>
+<p>プラグイン削除後も、既にマーカーが適用された投稿のHTMLマークアップは残ります。マーカーのCSSが読み込まれなくなるため、フロントエンドではハイライト装飾が表示されなくなりますが、テキスト内容自体は影響を受けません。</p>
+</div>
+
+<div class="callout callout-warning">
+<p class="callout-title">残留マークアップについて</p>
+<p>マーカーを適用した投稿を再編集すると、ブロックエディタが不明なフォーマットとして認識する場合があります。その場合は「HTMLとして編集」から該当のマークアップを手動で削除してください。</p>
+</div>
+
+<nav class="page-nav">
+<a href="usage.html" class="prev">&laquo; 使い方</a>
+<span></span>
+</div>
+
+<footer class="manual-footer"><p>作者: <a href="https://www.tsuyoshikashiwazaki.jp/profile/" target="_blank" rel="noopener">柏崎剛（Tsuyoshi Kashiwazaki）</a></p><p>プラグイン: Kashiwazaki SEO Highlight Marker v1.0.0</p></footer>
+
+</main>
+
+<div class="lightbox"></div>
+<script src="js/manual.js?v=1"></script>
+</body>
+</html>

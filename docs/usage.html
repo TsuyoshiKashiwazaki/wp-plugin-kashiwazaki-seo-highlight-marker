@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>使い方 - Kashiwazaki SEO Highlight Marker マニュアル</title>
+<link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+
+<button class="hamburger-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+
+<nav class="sidebar">
+<div class="sidebar-header"><h2 style="color:#fff;">Highlight Marker</h2><span class="version">v1.0.0</span><img src="images/main-visual.png" alt="" style="width:100%;border-radius:4px;margin-top:8px;"></div>
+<ul><li><a href="index.html">概要</a></li><li><a href="setup.html">インストール</a></li><li><a href="usage.html">使い方</a></li><li><a href="troubleshooting.html">トラブルシューティング</a></li></ul>
+</nav>
+
+<main class="content">
+
+<h1>使い方</h1>
+
+<p class="lead">Kashiwazaki SEO Highlight Marker の使い方はとてもシンプルです。ブロックエディタでテキストを選択し、ツールバーのマーカーボタンをクリックするだけで蛍光ペン風の装飾を適用できます。</p>
+
+<h2>マーカーを適用する</h2>
+
+<div class="step">
+<span class="step-number">1</span>
+<div class="step-body">
+<p>投稿または固定ページの編集画面をブロックエディタで開きます。</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">2</span>
+<div class="step-body">
+<p>段落ブロック・見出しブロック・リストブロックなど、テキストを含むブロック内で装飾したいテキストを選択します。</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">3</span>
+<div class="step-body">
+<p>リッチテキストツールバーに表示されるマーカーボタン（蛍光ペンアイコン）をクリックします。</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">4</span>
+<div class="step-body">
+<p>選択したテキストに蛍光ペン風のハイライト装飾が適用されます。エディタ上でもプレビューが確認できます。</p>
+</div>
+</div>
+
+<figure class="infographic">
+<img src="images/infographics/usage-flow.png" alt="マーカー適用の流れ">
+<figcaption>テキスト選択からマーカー適用までの流れ</figcaption>
+</figure>
+
+<h3>フロントエンド表示例</h3>
+<figure class="screenshot">
+    <img src="images/screenshots/03-frontend-marker.png" alt="蛍光マーカーの表示例" class="lightbox-trigger">
+    <figcaption>フロントエンドでのマーカー適用テキスト</figcaption>
+</figure>
+
+<h2>マーカーを解除する</h2>
+
+<div class="step">
+<span class="step-number">1</span>
+<div class="step-body">
+<p>マーカーが適用されているテキストを選択します。</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">2</span>
+<div class="step-body">
+<p>リッチテキストツールバーのマーカーボタンを再度クリックします。ボタンがトグル（ON/OFF切り替え）として動作し、マーカーが解除されます。</p>
+</div>
+</div>
+
+<div class="callout callout-tip">
+<p class="callout-title">太字・イタリックと同じ操作感</p>
+<p>マーカーの適用・解除は、WordPressの太字（Bold）やイタリック（Italic）と同じリッチテキストフォーマットの操作感です。テキストを選択してボタンをクリックするだけです。</p>
+</div>
+
+<h2>対応ブロック</h2>
+
+<p>マーカー機能はリッチテキスト（RichText）をサポートするすべてのブロックで利用できます。主な対応ブロックは以下の通りです。</p>
+
+<table class="widefat">
+<thead>
+<tr><th style="width:35%;">ブロック</th><th>説明</th></tr>
+</thead>
+<tbody>
+<tr><td>段落</td><td>最も一般的な使用場面。本文テキストのハイライトに最適</td></tr>
+<tr><td>見出し</td><td>見出しテキストの一部を強調する場合に使用</td></tr>
+<tr><td>リスト</td><td>リスト項目内の重要なキーワードをハイライト</td></tr>
+<tr><td>引用</td><td>引用文内の重要箇所を強調</td></tr>
+<tr><td>テーブル</td><td>テーブルセル内のテキストをハイライト</td></tr>
+</tbody>
+</table>
+
+<h2>フロントエンドでの表示</h2>
+
+<p>エディタで適用したマーカーは、公開ページ（フロントエンド）でも同様に表示されます。</p>
+
+<ul>
+<li><strong>フロントエンドCSS:</strong> 0.6KB の軽量CSSのみが読み込まれます</li>
+<li><strong>JavaScriptなし:</strong> フロントエンドではJavaScriptは一切読み込まれません</li>
+<li><strong>パフォーマンス影響:</strong> Core Web Vitals（LCP・FID・CLS）への影響はゼロです</li>
+</ul>
+
+<div class="callout callout-note">
+<p class="callout-title">CSSの読み込みについて</p>
+<p>フロントエンドのCSSは <code>enqueue_block_assets</code> フックを通じて読み込まれます。わずか0.6KBのため、ページ読み込み速度への影響は実質ゼロです。</p>
+</div>
+
+<h2>効果的な使い方のヒント</h2>
+
+<h3>読者の注意を引くポイントに使う</h3>
+
+<p>マーカーは、記事内で特に読者に注目してほしい箇所に使用すると効果的です。結論や重要なデータ、アクションを促すテキストなどにハイライトを適用しましょう。</p>
+
+<h3>使いすぎに注意</h3>
+
+<p>マーカーを多用しすぎると、どこが重要なのか分かりにくくなります。1つの段落につき1〜2箇所程度に抑えると、視覚的な効果が最大限に発揮されます。</p>
+
+<div class="callout callout-warning">
+<p class="callout-title">マーカーとSEOの関係</p>
+<p>蛍光ペンマーカーはCSSによる視覚的な装飾であり、検索エンジンのクローラーには認識されません。マーカーを適用しても検索順位に直接的な影響はありません。ただし、読者のエンゲージメント（ページ滞在時間、スクロール深度）の向上を通じて間接的にSEOに寄与する可能性があります。</p>
+</div>
+
+<h3>GEO（AI検索）との関係</h3>
+
+<p>AI（ChatGPT、Gemini、Perplexity など）がコンテンツを参照する際に読み取るのは、CSSスタイルではなくテキストコンテンツそのものです。マーカーの有無がAIの回答生成に直接影響することはありません。重要なのは、ハイライトされたテキストの内容自体の質です。</p>
+
+<nav class="page-nav">
+<a href="setup.html" class="prev">&laquo; インストール</a>
+<a href="troubleshooting.html" class="next">トラブルシューティング &raquo;</a>
+</div>
+
+<footer class="manual-footer"><p>作者: <a href="https://www.tsuyoshikashiwazaki.jp/profile/" target="_blank" rel="noopener">柏崎剛（Tsuyoshi Kashiwazaki）</a></p><p>プラグイン: Kashiwazaki SEO Highlight Marker v1.0.0</p></footer>
+
+</main>
+
+<div class="lightbox"></div>
+<script src="js/manual.js?v=1"></script>
+</body>
+</html>
